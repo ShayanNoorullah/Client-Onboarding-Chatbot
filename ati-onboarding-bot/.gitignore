@@ -16,3 +16,6 @@ ATI_DESIGN_GUIDE_DOC.md
 AT_ DOC.docx
 ATI_DOC.md
 
+
+# Frontend dependencies
+node_modules/
